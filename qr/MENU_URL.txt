@@ -1,0 +1,4 @@
+# Public URL where the menu is hosted (must be https for phones).
+# After editing, run: python tools/generate_qr.py
+
+https://negresco-menu.netlify.app/
